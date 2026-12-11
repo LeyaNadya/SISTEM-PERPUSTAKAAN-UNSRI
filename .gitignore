@@ -1,0 +1,25 @@
+# Build & Output
+target/
+out/
+build/
+dist/
+*.class
+*.jar
+*.war
+*.ear
+
+# NetBeans
+nbproject/private/
+
+# VS Code
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# OS & Temp
+.DS_Store
+Thumbs.db
+sources.txt
+*.log
